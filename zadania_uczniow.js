@@ -12,5 +12,5 @@ const profilUcznia = {
     wzorMatematyczny: "x + 2x + (x + 3) = 15    ",
     poprawnaOdpowiedz: "366",
     podpowiedz: "Oznacz pierwszą cyfrę jako x i rozwiąż równanie 4x + 3 = 15.",
-    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push! "
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push! (Zadanie 3)"
 };
