@@ -5,12 +5,12 @@
 // Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
 const profilUcznia = {
-    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
+    imieNazwisko: "Filip Ści",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
-    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
-    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
-    poprawnaOdpowiedz: "6",
-    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    tytulZadania: "Kod dostępu",
+    trescZadania: "Odgadnij trzycyfrowy kod. Suma cyfr wynosi 15. Druga cyfra jest dwa razy większa od pierwszej, a trzecia jest o 3 większa od pierwszej.",
+    wzorMatematyczny: "x + 2x + (x + 3) = 15    ",
+    poprawnaOdpowiedz: "366",
+    podpowiedz: "Oznacz pierwszą cyfrę jako x i rozwiąż równanie 4x + 3 = 15.",
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 };
