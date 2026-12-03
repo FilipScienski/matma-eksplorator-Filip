@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Filip Ści",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    tytulZadania: "Kod dostępu",
+    trescZadania: "Odgadnij trzycyfrowy kod. Suma cyfr wynosi 15. Druga cyfra jest dwa razy większa od pierwszej, a trzecia jest o 3 większa od pierwszej.",
+    wzorMatematyczny: "x + 2x + (x + 3) = 15    ",
+    poprawnaOdpowiedz: "366",
+    podpowiedz: "Oznacz pierwszą cyfrę jako x i rozwiąż równanie 4x + 3 = 15.",
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 };
